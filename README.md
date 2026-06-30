@@ -1,25 +1,25 @@
 # 2DShootingTutorial
 
-# 06.24
-## 매니저 설정
-### 시스템 매니저
+## 06.24
+### 매니저 설정
+#### 시스템 매니저
 - gamemanager : 게임 상태 관리
 - uimanager : ui의 출력과 상태 별 on off 관리
-### 로직 매니저
+#### 로직 매니저
 - scoremanager : 점수 계산 + playing 상태에서 점수 출력
 	코드 효율 상 여기에 ui 출력도 일부 배치
 - playercontroller : 플레이어 조작, 충돌
 - enemyspawner : 적군 주기적으로 자동 생성
 
-## 시스템/UI (게임 상태 별로 만듬)
+### 시스템/UI (게임 상태 별로 만듬)
 Title : 타이틀 시작 버튼, 타이틀 텍스트
 Playing : 게임 중 점수 텍스트
 gameover : 게임오버 텍스트, 최종 점수 텍스트
 
-## 액션/이펙트
+### 액션/이펙트
 UI 오브젝트와 배경 같은 부모로 둬서 gamemanager에서 on off
 
-# 06.26 추가 사항
+## 06.26 추가 사항
 
 Mcp for unity 추가해서 claude code 연결
 
@@ -29,7 +29,7 @@ Mcp for unity 추가해서 claude code 연결
 
 scriptableobject 형태로 몬스터를 관리
 
-# 06.27 추가 사항
+## 06.27 추가 사항
 
 총알 로직 추가
 다른 물체랑 똑같이 kinematic으로 만들고 trigger로만 이벤트 관리
