@@ -1,5 +1,8 @@
 # 2DShootingTutorial
-
+## 출처
+https://wikidocs.net/book/19601
+초코글쟁님의 Fast Track 빠르게 익히는 Unity 6: 입문편
+마지막 챕터 통합 실습
 ## 06.24
 ### 매니저 설정
 #### 시스템 매니저
